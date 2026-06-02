@@ -1,0 +1,257 @@
+/* ==========================================================================
+   Custom styles — Halina Cho · Pastel / Instagram-inspired
+   ========================================================================== */
+
+/* ---------- Typography ---------- */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.page__title,
+.archive__item-title {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+/* ---------- Masthead / Nav ---------- */
+.masthead {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background-color: rgba(250, 250, 250, 0.85) !important;
+  border-bottom: 1px solid var(--global-border-color);
+
+  &__inner-wrap {
+    padding-top: 0.8em;
+    padding-bottom: 0.8em;
+  }
+}
+
+.site-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+/* Nav links */
+.greedy-nav {
+  background: transparent;
+
+  a {
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    padding: 0.4em 0.75em;
+    border-radius: 999px;
+    transition: background 0.2s ease, color 0.2s ease;
+
+    &:hover {
+      background-color: var(--global-border-color);
+    }
+  }
+}
+
+/* ---------- Sidebar (author profile) ---------- */
+.sidebar.sticky {
+  padding-top: 2rem;
+}
+
+.author__avatar img {
+  border-radius: 50%;
+  border: 3px solid var(--global-border-color);
+  box-shadow: 0 4px 20px rgba(107, 191, 191, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 30px rgba(107, 191, 191, 0.25);
+  }
+}
+
+.author__name {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.15rem;
+}
+
+.author__bio {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--global-text-color-light);
+}
+
+.author__urls-wrapper {
+  .btn {
+    font-size: 0.78rem;
+    border-radius: 999px;
+    border: 1px solid var(--global-border-color);
+    background: transparent;
+    padding: 0.35em 1em;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: var(--global-base-color);
+      color: #fff;
+      border-color: var(--global-base-color);
+    }
+  }
+}
+
+/* ---------- Page content ---------- */
+.page__content {
+  p {
+    line-height: 1.85;
+    color: var(--global-text-color);
+  }
+
+  a {
+    text-decoration: none;
+    border-bottom: 1px solid rgba(107, 191, 191, 0.4);
+    transition: border-color 0.2s ease;
+
+    &:hover {
+      border-color: var(--global-base-color);
+    }
+  }
+}
+
+/* ---------- Archive / Blog cards ---------- */
+.archive__item {
+  border: 1px solid var(--global-border-color);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(107, 191, 191, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(107, 191, 191, 0.14);
+  }
+
+  &-title a {
+    text-decoration: none;
+    border: none;
+    color: var(--global-text-color);
+
+    &:hover {
+      color: var(--global-base-color);
+    }
+  }
+
+  &-excerpt {
+    font-size: 0.88rem;
+    color: var(--global-text-color-light);
+    line-height: 1.7;
+  }
+}
+
+/* ---------- Portfolio grid ---------- */
+.grid__item {
+  border: 1px solid var(--global-border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(107, 191, 191, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(107, 191, 191, 0.16);
+  }
+
+  .archive__item-teaser img {
+    border-radius: 0;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+  }
+
+  .archive__item-body {
+    padding: 1rem 1.25rem 1.25rem;
+  }
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 0.85rem;
+  letter-spacing: 0.01em;
+  padding: 0.5em 1.4em;
+  transition: all 0.2s ease;
+
+  &--primary {
+    background-color: var(--global-base-color);
+    border-color: var(--global-base-color);
+
+    &:hover {
+      background-color: #4AA5A5;
+      border-color: #4AA5A5;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(107, 191, 191, 0.3);
+    }
+  }
+}
+
+/* ---------- Footer ---------- */
+.page__footer {
+  border-top: 1px solid var(--global-border-color);
+  background-color: var(--global-footer-bg-color) !important;
+
+  footer {
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+    padding: 1.5rem 0;
+  }
+}
+
+/* ---------- Tags / Taxonomy ---------- */
+.page__taxonomy-item {
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 999px;
+  padding: 0.2em 0.8em;
+  border: 1px solid var(--global-border-color);
+  background: transparent;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: var(--global-base-color);
+    color: #fff;
+    border-color: var(--global-base-color);
+  }
+}
+
+/* ---------- Read time / meta ---------- */
+.page__meta {
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  color: var(--global-text-color-light);
+}
+
+/* ---------- Headings on page ---------- */
+.page__title {
+  font-size: 2.2rem;
+  line-height: 1.2;
+  margin-bottom: 0.25em;
+}
+
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.2rem; }
+
+/* ---------- Horizontal rule ---------- */
+hr {
+  border: none;
+  border-top: 1px solid var(--global-border-color);
+  margin: 2rem 0;
+}
+
+/* ---------- Smooth scroll ---------- */
+html {
+  scroll-behavior: smooth;
+}
